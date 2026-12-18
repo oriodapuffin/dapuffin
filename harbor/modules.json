@@ -1,0 +1,68 @@
+{
+  "note": "da six hardware modules of Tide Watch, one of three is offered between waves, and they multiply each other instead of adding",
+  "modules": [
+    {
+      "name": "Echo Capacitor",
+      "tag": "CHAIN",
+      "does": "every Harmonic Lock fires an echo pulse that locks da nearest signal on any channel",
+      "echo_delay_seconds": 0.45
+    },
+    {
+      "name": "Split Antenna",
+      "tag": "ARC",
+      "does": "locking da center channel arcs sideways and pulls da neighbouring pulses into da capture ring",
+      "favourite_of": "Vesper"
+    },
+    {
+      "name": "Compass Drift",
+      "tag": "BOUNCE",
+      "does": "a missed pulse bounces back upward once for a second chance instead of damaging da beacon",
+      "bounce_speed": 0.5,
+      "bounces": 1,
+      "favourite_of": "Vesper"
+    },
+    {
+      "name": "Resonant Prism",
+      "tag": "SURGE",
+      "does": "reaching da streak opens da whole capture zone into a Golden Harmonic window",
+      "streak_needed": 4,
+      "window_seconds": 5
+    },
+    {
+      "name": "Tidal Overdrive",
+      "tag": "SCORE",
+      "does": "two catches close together turn da next pulse into a Golden Beacon",
+      "catches_needed": 2,
+      "within_seconds": 1.6,
+      "score_multiplier": 3
+    },
+    {
+      "name": "Vesper's Filament",
+      "tag": "SHIELD",
+      "does": "restores Beacon Integrity on every wave cleared and adds bonus score while at full integrity",
+      "integrity_per_wave": 1,
+      "full_integrity_bonus": 0.35,
+      "named_after": "Vesper"
+    }
+  ],
+  "good_together": [
+    {
+      "build": ["Echo Capacitor", "Tidal Overdrive", "Resonant Prism"],
+      "why": "a chain reaction, every lock sets off da next"
+    },
+    {
+      "build": ["Compass Drift", "Vesper's Filament"],
+      "why": "da careful build, hard to sink"
+    }
+  ],
+  "controls": { "channels": ["A", "S", "D"], "harmonic_lock": "Space" },
+  "ranks": ["Deckhand", "Signalman", "Keeper", "Navigator", "Lighthouse Master"],
+  "lighthouse_master_from_points": 4000,
+  "station_themes": [
+    { "name": "Signal Vermilion", "earned_by": "standard issue" },
+    { "name": "Sodium Lantern", "earned_by": "complete 1 shift" },
+    { "name": "Kelp Phosphor", "earned_by": "reach a 10x streak" },
+    { "name": "North Sea Radar", "earned_by": "score 2,000 or more in one shift" },
+    { "name": "Brass Fresnel", "earned_by": "win 3 shifts or lock 60 signals in total" }
+  ]
+}
